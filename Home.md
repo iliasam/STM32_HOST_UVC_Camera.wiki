@@ -8,3 +8,5 @@ Cameras with confirmed working:
   
 NOT supported:  
 *  Logitech B525 HD - strangely working in USB FS mode 
+*  VID_0C45&PID_6007 - not true UVC?
+*  VID_058F&PID_0362 - support YUY2 and MJPEG, but working strangely, need more investigations.
