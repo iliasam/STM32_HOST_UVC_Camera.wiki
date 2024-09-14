@@ -7,4 +7,4 @@ Cameras with confirmed working:
 * Defender G-Lens 323 (VID_0C45&PID_6340) - YUY2 mode only!
   
 NOT supported:  
-*  Logitech B525 HD
+*  Logitech B525 HD - strangely working in USB FS mode 
